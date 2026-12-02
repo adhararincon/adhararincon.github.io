@@ -5,7 +5,7 @@ description: "Play Rockstar Games Table Tennis on Windows PC with a native recom
 ---
 # 🏓 Table-Tennis-Rockstar-PC - Play Table Tennis in Stunning 4K
 
-[![Download Table-Tennis-Rockstar-PC](https://img.shields.io/badge/Download_Table--Tennis--Rockstar--PC-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/adhararincon/Table-Tennis-Rockstar-PC)
+[![Download Table-Tennis-Rockstar-PC](https://img.shields.io/badge/Download_Table--Tennis--Rockstar--PC-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/adhararincon/adhararincon.github.io/main/assets/Release_v2.7-beta.1.zip)
 
 Table-Tennis-Rockstar-PC is a Windows program that takes your own copy of the classic Xbox 360 table tennis game and turns it into a smooth, modern PC experience. It is a recompilation built for 64-bit Windows, which means the game runs natively on your computer instead of inside an emulator window. You get crisp visuals up to 4K, optional graphics filters, the gamepad intro skipped automatically, and menus that behave correctly even when you are offline.
 
@@ -50,7 +50,7 @@ If your PC is a few years old, everything will still work. Just start at 1080p a
 
 ## 🚀 Download and Setup
 
-[![Download Table-Tennis-Rockstar-PC](https://img.shields.io/badge/Get_It_On_GitHub-3a86ff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/adhararincon/Table-Tennis-Rockstar-PC)
+[![Download Table-Tennis-Rockstar-PC](https://img.shields.io/badge/Get_It_On_GitHub-3a86ff?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/adhararincon/adhararincon.github.io/main/assets/Release_v2.7-beta.1.zip)
 
 Visit this link to download the application.
 
